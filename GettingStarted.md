@@ -4,4 +4,4 @@
 
 2. Next, you'll want to connect the Arduino Board to the PC you wish to run the solar tracer software on.
 
-### [Getting Started](GettingStarted) | [Home](Home)
+### [Application Usage](AppUsage) | [Home](Home)
