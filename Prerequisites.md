@@ -6,4 +6,4 @@
   2. Secondly, you will need a CAT5 network cable to be attached to the Arduino. I will refer you to [this](http://www.instructables.com/id/Use-Arduino-to-Communicate-with-Tracer-MT5-Charge-/) tutorial.
   3. Finally, a little bit of patience and perseverance.
 
-### [Home](Home)
+### [Home](Home) | [Application Usage](AppUsage)
