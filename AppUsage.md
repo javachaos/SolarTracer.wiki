@@ -4,3 +4,5 @@
   1. Start by launching the SolarTracer.exe found in the SolarTracer/bin/ directory.
   2. Next, select the drop-down box highlighted below, and select the desired port. ![](https://github.com/javachaos/SolarTracer/blob/master/src/main/resources/solar_tracer_w1.png)
   3. You should see the data start rolling in within the next few seconds.
+
+### [Home](Home)
