@@ -7,4 +7,8 @@
 
 **Note:** Any bug will be printed inside the log file. If you encounter a bug feel free to send a copy of the latest log file to me via email.
 
+* The load on / off toggle button will toggle the MT-5 load on or off.
+* The update frequency will change how quickly the data points arrive.
+* Selecting the tabs at the top right will show each corresponding graph.
+
 ### [Getting Started](GettingStarted) | [Home](Home)
